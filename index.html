@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Biblioteca</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>📚 Sistema de Biblioteca</h1>
+        <p>Gestión sencilla de libros</p>
+    </header>
+
+    <main>
+        <!-- Formulario -->
+        <section class="contenedor formulario">
+            <h2>Agregar nuevo libro</h2>
+
+            <form id="formLibro">
+                <input 
+                    type="text" 
+                    id="titulo" 
+                    placeholder="Título del libro" 
+                    required
+                >
+
+                <input 
+                    type="text" 
+                    id="autor" 
+                    placeholder="Nombre del autor" 
+                    required
+                >
+
+                <select id="estado">
+                    <option value="Disponible">Disponible</option>
+                    <option value="Prestado">Prestado</option>
+                </select>
+
+                <button type="submit">➕ Agregar libro</button>
+            </form>
+        </section>
+
+        <!-- Buscador -->
+        <section class="contenedor">
+            <h2>Buscar libro</h2>
+
+            <input 
+                type="text" 
+                id="buscador" 
+                placeholder="Buscar por título o autor..."
+            >
+        </section>
+
+        <!-- Estadísticas -->
+        <section class="estadisticas">
+            <div class="tarjeta">
+                <h3 id="totalLibros">0</h3>
+                <p>Total de libros</p>
+            </div>
+
+            <div class="tarjeta disponible">
+                <h3 id="totalDisponibles">0</h3>
+                <p>Disponibles</p>
+            </div>
+
+            <div class="tarjeta prestado">
+                <h3 id="totalPrestados">0</h3>
+                <p>Prestados</p>
+            </div>
+        </section>
+
+        <!-- Lista de libros -->
+        <section class="contenedor">
+            <h2>Lista de libros</h2>
+
+            <div id="mensajeVacio">
+                No hay libros registrados.
+            </div>
+
+            <div class="tabla-responsive">
+                <table id="tablaLibros">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Título</th>
+                            <th>Autor</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="listaLibros">
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 - MVP Sistema de Biblioteca | Creado con HTML, CSS, JavaScript e IA</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
